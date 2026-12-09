@@ -1,0 +1,14 @@
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# Build outputs and dependencies
+target/
+build/
+dist/
+node_modules/
+
+# Environment and local secrets
+.env
+*.local
